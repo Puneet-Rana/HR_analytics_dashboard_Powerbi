@@ -1,0 +1,9 @@
+Problem Statement
+
+Built an HR Analytics Dashboard to analyze employee attrition trends, identify high-risk employee groups, and support data-driven retention strategies.
+
+Detailed Problem Statement
+
+Employee attrition can increase recruitment costs, reduce productivity, and impact organizational stability. This project focuses on analyzing HR employee data to identify the key factors influencing attrition, such as overtime, job satisfaction, income, work-life balance, and promotion history. Using Python, SQL, and Power BI, an interactive HR Analytics Dashboard was developed to uncover attrition trends, identify high-risk employee groups, and support data-driven retention strategies.
+
+
